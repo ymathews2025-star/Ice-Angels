@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FrostWear Clothing</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      color: #222;
+    }
+    header {
+      background: #0b3c5d;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav a {
+      color: white;
+      margin-left: 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: linear-gradient(to right, #1c92d2, #f2fcfe);
+      padding: 3rem 2rem;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      padding: 2rem;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 1rem;
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    .card h3 {
+      margin: 0.7rem 0 0.3rem;
+    }
+    .card p {
+      margin: 0.3rem 0;
+    }
+    .card button {
+      margin-top: 0.5rem;
+      padding: 0.5rem 1rem;
+      border: none;
+      border-radius: 5px;
+      background: #0b3c5d;
+      color: white;
+      cursor: pointer;
+    }
+    .card button:hover {
+      background: #06283d;
+    }
+    footer {
+      background: #0b3c5d;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>FrostWear</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#products">Shop</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Stay Cool. Dress Icy.</h2>
+    <p>Modern streetwear inspired by cold tones.</p>
+  </section>
+
+  <section id="products" class="products">
+    <div class="card">
+      <img src="https://via.placeholder.com/300x300" alt="Hoodie" />
+      <h3>Icy Blue Hoodie</h3>
+      <p>$45.00</p>
+      <button onclick="addToCart('Icy Blue Hoodie')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x300" alt="T-Shirt" />
+      <h3>Frost Tee</h3>
+      <p>$25.00</p>
+      <button onclick="addToCart('Frost Tee')">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://via.placeholder.com/300x300" alt="Jacket" />
+      <h3>Winter Jacket</h3>
+      <p>$80.00</p>
+      <button onclick="addToCart('Winter Jacket')">Add to Cart</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 FrostWear. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function addToCart(item) {
+      alert(item + ' added to cart!');
+    }
+  </script>
+
+</body>
+</html>
